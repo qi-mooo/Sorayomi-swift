@@ -1,0 +1,444 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		030E82AD52133E004B702B48 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = "TEMP_34E35893-9844-4F84-BAE2-308F80FDD14B" /* ContentView.swift */; };
+		593865C7D527A08CCDDC839F /* Source.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F76D57E0B6171031EBD1B8E /* Source.swift */; };
+		5EDDE4A2494912CB31F53710 /* ImageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91C1EB7FF5AF0024783DD047 /* ImageCache.swift */; };
+		61FE4A1E10A9F9BBB6A04B47 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE4CB37075EFDEF89FBD0DC /* LibraryView.swift */; };
+		71909CB086A200CF9FC2EF24 /* Sorayomi.xcodeproj in Resources */ = {isa = PBXBuildFile; fileRef = "TEMP_E3EC0F0F-2F2D-4C32-84B9-0CC181F4C3F8" /* Sorayomi.xcodeproj */; };
+		7368071F882EE9698763ACC6 /* generate_icons.py in Resources */ = {isa = PBXBuildFile; fileRef = "TEMP_92A31949-E45B-4BE1-9385-B9A020299743" /* generate_icons.py */; };
+		74EF1F0CDF40074873E99943 /* MangaItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC398FADAD56804105C0BB1E /* MangaItemView.swift */; };
+		790F8BEBBF4C7335137A9B28 /* LogsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185F3064845A1152FF228F33 /* LogsView.swift */; };
+		7F01D8B7A18EFCA2B07CD603 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = "TEMP_8C49F4CA-5915-4B76-86C4-6F9FCDF2827D" /* Assets.xcassets */; };
+		8D0D31301F1CBF55CCD6FE37 /* CHANGELOG.md in Resources */ = {isa = PBXBuildFile; fileRef = "TEMP_DE97D689-E593-4E50-9F3F-D6B74C273DFF" /* CHANGELOG.md */; };
+		98D5EF162BFE8851EBF91118 /* MangaDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B533CD5D724A4DD7480F540 /* MangaDetailView.swift */; };
+		9AC9E3AE9EAA173C305428F8 /* LiquidGlass.swift in Sources */ = {isa = PBXBuildFile; fileRef = "TEMP_AA2999FE-ACA0-4402-8AA6-3CE74176DCFC" /* LiquidGlass.swift */; };
+		B8AD3E86CA56E80583EC30A5 /* SourceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 924298463B72E3D4B85563DE /* SourceDetailView.swift */; };
+		BCEBB6E99FBFFE777CB4695E /* temp_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = "TEMP_DF311EA7-BDCD-4912-AFAF-7EE8A43AC953" /* temp_icon.png */; };
+		C2F0188042BF43DB513FFED2 /* ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 850A607D7BD3069C672BD6F3 /* ReaderView.swift */; };
+		D3FCE03A32F21A59F74FBB64 /* BrowseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29967BF83484B2789599ACBA /* BrowseView.swift */; };
+		DA89EB0DE664586D55C3D0D9 /* Manga.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69217E2358A07E7B4E29A2A1 /* Manga.swift */; };
+		DEFBCC592CAE0502E85DF8E0 /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A25EC804B7B55468297006FE /* NetworkManager.swift */; };
+		E5791338015157D6C844A7AF /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68C4FEB7DF2CF19D1BB6BD75 /* Logger.swift */; };
+		F5F8F763A26B8A388511B27F /* SorayomiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = "TEMP_C70365A8-8049-4963-B3E2-F92980E93A4B" /* SorayomiApp.swift */; };
+		F81FACF8B87AA32E8591863D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB2DBA2E64A4973A96429D8 /* SettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0AFB26545A7D76F4EBB6319B /* Sorayomi.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Sorayomi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		185F3064845A1152FF228F33 /* LogsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogsView.swift; sourceTree = "<group>"; };
+		29967BF83484B2789599ACBA /* BrowseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseView.swift; sourceTree = "<group>"; };
+		2CB2DBA2E64A4973A96429D8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		5FE4CB37075EFDEF89FBD0DC /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		68C4FEB7DF2CF19D1BB6BD75 /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
+		69217E2358A07E7B4E29A2A1 /* Manga.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Manga.swift; sourceTree = "<group>"; };
+		6B533CD5D724A4DD7480F540 /* MangaDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MangaDetailView.swift; sourceTree = "<group>"; };
+		850A607D7BD3069C672BD6F3 /* ReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderView.swift; sourceTree = "<group>"; };
+		91C1EB7FF5AF0024783DD047 /* ImageCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageCache.swift; sourceTree = "<group>"; };
+		924298463B72E3D4B85563DE /* SourceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceDetailView.swift; sourceTree = "<group>"; };
+		9F76D57E0B6171031EBD1B8E /* Source.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source.swift; sourceTree = "<group>"; };
+		A25EC804B7B55468297006FE /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		FC398FADAD56804105C0BB1E /* MangaItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MangaItemView.swift; sourceTree = "<group>"; };
+		"TEMP_34E35893-9844-4F84-BAE2-308F80FDD14B" /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		"TEMP_8C49F4CA-5915-4B76-86C4-6F9FCDF2827D" /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		"TEMP_92A31949-E45B-4BE1-9385-B9A020299743" /* generate_icons.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = generate_icons.py; sourceTree = "<group>"; };
+		"TEMP_AA2999FE-ACA0-4402-8AA6-3CE74176DCFC" /* LiquidGlass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidGlass.swift; sourceTree = "<group>"; };
+		"TEMP_C70365A8-8049-4963-B3E2-F92980E93A4B" /* SorayomiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SorayomiApp.swift; sourceTree = "<group>"; };
+		"TEMP_DE97D689-E593-4E50-9F3F-D6B74C273DFF" /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		"TEMP_DF311EA7-BDCD-4912-AFAF-7EE8A43AC953" /* temp_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = temp_icon.png; sourceTree = "<group>"; };
+		"TEMP_E3EC0F0F-2F2D-4C32-84B9-0CC181F4C3F8" /* Sorayomi.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = Sorayomi.xcodeproj; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07F2984984A1E475C21BFFAE /* Browse */ = {
+			isa = PBXGroup;
+			children = (
+				29967BF83484B2789599ACBA /* BrowseView.swift */,
+				924298463B72E3D4B85563DE /* SourceDetailView.swift */,
+			);
+			path = Browse;
+			sourceTree = "<group>";
+		};
+		108E83CD96B5CC1B30D69762 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0AFB26545A7D76F4EBB6319B /* Sorayomi.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		143765756CB9AB7108455D89 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				185F3064845A1152FF228F33 /* LogsView.swift */,
+				2CB2DBA2E64A4973A96429D8 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		37DF010EFCF16477BD3047B3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				69217E2358A07E7B4E29A2A1 /* Manga.swift */,
+				9F76D57E0B6171031EBD1B8E /* Source.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		50A4B74B8697A15C5474EEAF /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				5FE4CB37075EFDEF89FBD0DC /* LibraryView.swift */,
+				6B533CD5D724A4DD7480F540 /* MangaDetailView.swift */,
+				FC398FADAD56804105C0BB1E /* MangaItemView.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		6BF2E0F75DCD0B83145FC3DC /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				07F2984984A1E475C21BFFAE /* Browse */,
+				50A4B74B8697A15C5474EEAF /* Library */,
+				AE488306B7F4182B7FB08378 /* Reader */,
+				143765756CB9AB7108455D89 /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		9DC6AD6EBD5F9BE00BA08910 = {
+			isa = PBXGroup;
+			children = (
+				E66F8F36E779F6B8064F15BB /* Core */,
+				6BF2E0F75DCD0B83145FC3DC /* Features */,
+				108E83CD96B5CC1B30D69762 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AE488306B7F4182B7FB08378 /* Reader */ = {
+			isa = PBXGroup;
+			children = (
+				850A607D7BD3069C672BD6F3 /* ReaderView.swift */,
+			);
+			path = Reader;
+			sourceTree = "<group>";
+		};
+		E66F8F36E779F6B8064F15BB /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				91C1EB7FF5AF0024783DD047 /* ImageCache.swift */,
+				68C4FEB7DF2CF19D1BB6BD75 /* Logger.swift */,
+				A25EC804B7B55468297006FE /* NetworkManager.swift */,
+				37DF010EFCF16477BD3047B3 /* Models */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		"TEMP_5ACF7AED-80D6-47ED-9A3E-964E6F5457C2" /* Sorayomi-swift */ = {
+			isa = PBXGroup;
+			children = (
+				"TEMP_92A31949-E45B-4BE1-9385-B9A020299743" /* generate_icons.py */,
+				"TEMP_E3EC0F0F-2F2D-4C32-84B9-0CC181F4C3F8" /* Sorayomi.xcodeproj */,
+				"TEMP_AA2999FE-ACA0-4402-8AA6-3CE74176DCFC" /* LiquidGlass.swift */,
+				"TEMP_DE97D689-E593-4E50-9F3F-D6B74C273DFF" /* CHANGELOG.md */,
+				"TEMP_C70365A8-8049-4963-B3E2-F92980E93A4B" /* SorayomiApp.swift */,
+				"TEMP_8C49F4CA-5915-4B76-86C4-6F9FCDF2827D" /* Assets.xcassets */,
+				"TEMP_DF311EA7-BDCD-4912-AFAF-7EE8A43AC953" /* temp_icon.png */,
+				"TEMP_34E35893-9844-4F84-BAE2-308F80FDD14B" /* ContentView.swift */,
+				E66F8F36E779F6B8064F15BB /* Core */,
+				6BF2E0F75DCD0B83145FC3DC /* Features */,
+			);
+			path = "Sorayomi-swift";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E8D757F5537F982AD31C55D1 /* Sorayomi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70986731B74C1A8F6504E01A /* Build configuration list for PBXNativeTarget "Sorayomi" */;
+			buildPhases = (
+				7F88E38E6BCE9C7586C31A4A /* Sources */,
+				1C46FA1C9B693EA5CFAC5F22 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Sorayomi;
+			packageProductDependencies = (
+			);
+			productName = Sorayomi;
+			productReference = 0AFB26545A7D76F4EBB6319B /* Sorayomi.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00ABAED14F6687CB6EB270CF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					E8D757F5537F982AD31C55D1 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 804EDBB0DCA4FE2808327B87 /* Build configuration list for PBXProject "Sorayomi" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9DC6AD6EBD5F9BE00BA08910;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E8D757F5537F982AD31C55D1 /* Sorayomi */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1C46FA1C9B693EA5CFAC5F22 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F01D8B7A18EFCA2B07CD603 /* Assets.xcassets in Resources */,
+				8D0D31301F1CBF55CCD6FE37 /* CHANGELOG.md in Resources */,
+				71909CB086A200CF9FC2EF24 /* Sorayomi.xcodeproj in Resources */,
+				7368071F882EE9698763ACC6 /* generate_icons.py in Resources */,
+				BCEBB6E99FBFFE777CB4695E /* temp_icon.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7F88E38E6BCE9C7586C31A4A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3FCE03A32F21A59F74FBB64 /* BrowseView.swift in Sources */,
+				030E82AD52133E004B702B48 /* ContentView.swift in Sources */,
+				5EDDE4A2494912CB31F53710 /* ImageCache.swift in Sources */,
+				61FE4A1E10A9F9BBB6A04B47 /* LibraryView.swift in Sources */,
+				9AC9E3AE9EAA173C305428F8 /* LiquidGlass.swift in Sources */,
+				E5791338015157D6C844A7AF /* Logger.swift in Sources */,
+				790F8BEBBF4C7335137A9B28 /* LogsView.swift in Sources */,
+				DA89EB0DE664586D55C3D0D9 /* Manga.swift in Sources */,
+				98D5EF162BFE8851EBF91118 /* MangaDetailView.swift in Sources */,
+				74EF1F0CDF40074873E99943 /* MangaItemView.swift in Sources */,
+				DEFBCC592CAE0502E85DF8E0 /* NetworkManager.swift in Sources */,
+				C2F0188042BF43DB513FFED2 /* ReaderView.swift in Sources */,
+				F81FACF8B87AA32E8591863D /* SettingsView.swift in Sources */,
+				F5F8F763A26B8A388511B27F /* SorayomiApp.swift in Sources */,
+				593865C7D527A08CCDDC839F /* Source.swift in Sources */,
+				B8AD3E86CA56E80583EC30A5 /* SourceDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8235A1EB5D16304996E22023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8D0480FE23EDAA40D48A5943 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8E422E74BAF4557387506BB0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sorayomi.app;
+				PRODUCT_NAME = Sorayomi;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9AF21F0856D51904D4566B1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sorayomi.app;
+				PRODUCT_NAME = Sorayomi;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		70986731B74C1A8F6504E01A /* Build configuration list for PBXNativeTarget "Sorayomi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E422E74BAF4557387506BB0 /* Debug */,
+				9AF21F0856D51904D4566B1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		804EDBB0DCA4FE2808327B87 /* Build configuration list for PBXProject "Sorayomi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D0480FE23EDAA40D48A5943 /* Debug */,
+				8235A1EB5D16304996E22023 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 00ABAED14F6687CB6EB270CF /* Project object */;
+}
